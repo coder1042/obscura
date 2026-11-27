@@ -6676,7 +6676,7 @@ class Document extends Node {
     const get = _documentRealmMember(this, 'URL');
     return get ? Reflect.apply(get, this, []) : (_domParse("document_url") ?? "");
   }
-  get documentURI() { return this.URL; }
+get documentURI() { return this.URL; }
   get domain() {
     return this === globalThis.document
       ? (typeof this._effectiveDomain === "string" ? this._effectiveDomain : _documentUrlHost())

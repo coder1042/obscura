@@ -2213,7 +2213,7 @@ impl PreparedRender {
     ) -> Option<HashMap<&'static str, String>> {
         let style = self.layout.styles.get(&id)?;
         let rect = self.layout.rects.get(&id);
-        let mut out = non_geometric_computed_style(style);
+let mut out = non_geometric_computed_style(style);
         out.insert(
             "vertical-align",
             match style.vertical_align {
@@ -18459,7 +18459,7 @@ mod tests {
             r#"<style>#set{vertical-align:middle;list-style-type:square;
                  border-collapse:collapse;table-layout:fixed;text-transform:uppercase}</style>
                <table id="set"><tr><td>x</td></tr></table>
-               <div id="unset">a</div>"#,
+            <div id="unset">a</div>"#,
         );
         let mut resources = RenderResourceCache::default();
         let prepared =
